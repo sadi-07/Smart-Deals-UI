@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #5b409c;
+  --color-secondary: teal;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-[#5b409c] to-[#9F62F2] border-none text-white;
+}
+.btn-primary:hover {
+  @apply opacity-90;
+}
